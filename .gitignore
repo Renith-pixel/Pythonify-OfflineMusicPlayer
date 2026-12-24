@@ -1,1 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
 
+music/*
+!music/.gitkeep
+
+playlists/*
+!playlists/.gitkeep
